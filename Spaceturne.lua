@@ -1869,6 +1869,4 @@ function SpecTurneMain()
 
   print("[SpecTurne] carregado")
 end
-end
-
 SpecTurneMain()
