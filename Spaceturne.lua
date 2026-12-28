@@ -1866,5 +1866,3 @@ function SpecTurneMain()
     pcall(function() gui:Destroy() end)
     print("[SpecTurne] unloaded")
   end
-
-SpecTurneMain()
